@@ -1,0 +1,3 @@
+# one time each project to start git
+git init 
+git add .
